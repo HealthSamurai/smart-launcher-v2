@@ -15,7 +15,7 @@
     "@types/react": "^18.0.17",
     "@types/react-dom": "^18.0.6",
     "cors": "^2.8.5",
-    "express": "^4.18.2",
+    "express": "^4.22.1",
     "fhirclient": "^2.5.2",
     "if-env": "^1.0.4",
     "jsonwebtoken": "^8.5.1",
